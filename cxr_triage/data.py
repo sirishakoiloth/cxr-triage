@@ -36,8 +36,11 @@ def build_transforms(size: int, train: bool) -> transforms.Compose:
 
 class PneumoniaMNISTDataset(Dataset):
     def __init__(self, root: str, split: str, size: int = 224, train_aug: bool | None = None):
+        from pathlib import Path
+
         from medmnist import PneumoniaMNIST
 
+        Path(root).mkdir(parents=True, exist_ok=True)  # medmnist won't create its root folder
         self.base = PneumoniaMNIST(split=split, download=True, size=size, root=root)
         self.tf = build_transforms(size, train=(split == "train") if train_aug is None else train_aug)
         self.labels = self.base.labels.squeeze().astype(np.float32)
