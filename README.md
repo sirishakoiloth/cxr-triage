@@ -2,8 +2,6 @@
 
 A fine-tuned DenseNet-121 that scores pediatric chest X-rays for pneumonia, evaluated the way you would before a clinical pilot: a fixed operating point chosen for sensitivity, calibrated probabilities, confidence intervals, failure analysis, and a worklist simulation. It also benchmarks the model against a general-purpose vision LLM on the same images.
 
-> Research project on a public dataset. Not a medical device, not validated for clinical use.
-
 ## Why triage, not diagnosis
 
 In most reading rooms the problem isn't that radiologists can't see pneumonia. It's that the study sits in a queue behind dozens of normal ones. A model doesn't have to replace the read to be useful. It has to push the likely-positive studies to the top without missing many. That changes what to optimize:
