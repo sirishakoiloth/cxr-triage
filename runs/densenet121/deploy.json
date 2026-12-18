@@ -1,0 +1,6 @@
+{
+  "temperature": 1.0355775356292725,
+  "threshold": 0.9553374648094177,
+  "arch": "densenet121",
+  "size": 224
+}

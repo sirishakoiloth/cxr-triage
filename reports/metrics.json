@@ -1,0 +1,50 @@
+{
+  "arch": "densenet121",
+  "epoch": 12,
+  "temperature": 1.0355775356292725,
+  "threshold": 0.9553374648094177,
+  "target_sensitivity": 0.95,
+  "synthetic_data": false,
+  "val": {
+    "auroc": 0.9995810720746453,
+    "n": 524
+  },
+  "test": {
+    "n": 624,
+    "prevalence": 0.625,
+    "auroc": 0.9917652859960552,
+    "auroc_ci": [
+      0.982897694958491,
+      0.9979156415714613
+    ],
+    "auprc": 0.9928037426947343,
+    "ece": 0.040604043659419775,
+    "threshold": 0.9553374648094177,
+    "tp": 381,
+    "fn": 9,
+    "tn": 226,
+    "fp": 8,
+    "sensitivity": 0.9769230769230769,
+    "specificity": 0.9658119658119658,
+    "ppv": 0.9794344473007712,
+    "npv": 0.9617021276595744,
+    "sensitivity_ci": [
+      0.9609732244021706,
+      0.9901234567901235
+    ],
+    "specificity_ci": [
+      0.9426229508196722,
+      0.9870143864755934
+    ]
+  },
+  "ece_raw_test": 0.039628653978117,
+  "triage": {
+    "prevalence": 0.15,
+    "queue_size": 100,
+    "trials": 500,
+    "fifo_mean_position": 0.4909426666666667,
+    "model_mean_position": 0.07668666666666668,
+    "fifo_read_in_first_quarter": 0.25653333333333334,
+    "model_read_in_first_quarter": 0.9944
+  }
+}
